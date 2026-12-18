@@ -1,0 +1,87 @@
+{
+  "base": {
+    "source": "https://github.com/hrs-allbsd/mozc/tree/9736688a69a8beb4a5426723b0ea487a753c4a5b/src/data/dictionary_oss",
+    "dictionaries": {
+      "base-general": {
+        "entries": 236180,
+        ".euc": "19c2cd96b1899d76f5a55b60932f280df973848fcf74af54ba6d68a6ca82f25e",
+        ".dic": "8c1e5a82486984b00d236115a389c65376cf7d6e806d6b5c7d7e46ed711daf3e"
+      },
+      "base-person": {
+        "entries": 137123,
+        ".euc": "406df6cece28e2bcb3d9c2c50cd69ce5e9de1d6eee744541737ef49e646daa53",
+        ".dic": "a96557ab250884283deccd37860c41d87b5fe55f4e6632503080f0a3669d70a2"
+      },
+      "base-place": {
+        "entries": 47196,
+        ".euc": "436be5fe713a7235b6fd3692d37ac4b708cadddfd90ba75c95584c44bea2562c",
+        ".dic": "9ea3c75caea8fafa03101b81617d001913570f4078a696f6a3cd9ca89bcf0e7d"
+      },
+      "base-proper": {
+        "entries": 75896,
+        ".euc": "db5e49896f4b160a3746623210892ce8bf3c8559ffdfc654180e7db2699c722d",
+        ".dic": "429297b0eb5b2a30fc3fe3606025422e9fe1bffc9d46689f480dbcbc5028aa75"
+      }
+    }
+  },
+  "ut-alt-cannadic": {
+    "source": "https://github.com/utuhiro78/mozcdic-ut-alt-cannadic/tree/e7230d7f6d9b72cb656a1eb23d2ccdb7c70d141f",
+    "dictionaries": {
+      "ut-alt-cannadic": {
+        "entries": 52842,
+        ".euc": "bd1be6069dc4381ce36a135d98d16e38ca8832ec075ea537e48997f10ed45fe2",
+        ".dic": "a07c8b2eb57f17d31b697abe2852cd966d23cc9b9629e39d9f89e8356542c153"
+      }
+    }
+  },
+  "ut-neologd": {
+    "source": "https://github.com/utuhiro78/mozcdic-ut-neologd/tree/d8307abf02b830b185c9320822cffa0d0787c54e",
+    "dictionaries": {
+      "ut-neologd": {
+        "entries": 1141359,
+        ".euc": "a058bc27d362413ebb565a2b5ac7d841486225b00d8c5d96c288d9dba5c73e34",
+        ".dic": "fce5e8ac03664133e30cedc856e9c5dd902b6edd5935c01b0a1ee5da88db3463"
+      }
+    }
+  },
+  "ut-personal-names": {
+    "source": "https://github.com/utuhiro78/mozcdic-ut-personal-names/tree/3da38e0187c5db754c420a5733ae95640652323c",
+    "dictionaries": {
+      "ut-personal-names": {
+        "entries": 76345,
+        ".euc": "3cc419d684854bcc1e9b69dfbc7a49f89a98d405ef6476f623b3448f0b8ff4d3",
+        ".dic": "ba1826ee3ef2d768e7051d2be14fd054d96710e21dcfb245c2f9ab927e79076e"
+      }
+    }
+  },
+  "ut-place-names": {
+    "source": "https://github.com/utuhiro78/mozcdic-ut-place-names/tree/7e2b4422837846ea2e78d1a34856d95001d5941a",
+    "dictionaries": {
+      "ut-place-names": {
+        "entries": 183155,
+        ".euc": "ee6e0affc661bd95d090c9af69ceb8e153e4975630892e5a89ec1e39058f643f",
+        ".dic": "d2721b934f3f1ea86d1c090ecde34179735dee5d2d0a72de1d27966a09651cc2"
+      }
+    }
+  },
+  "ut-skk-jisyo": {
+    "source": "https://github.com/utuhiro78/mozcdic-ut-skk-jisyo/tree/7c02e535bd6d999a715a53b58c3366f2401bfb7f",
+    "dictionaries": {
+      "ut-skk-jisyo": {
+        "entries": 23905,
+        ".euc": "333f2235d1e956fdb2e072d67f224168c55ee0268dbf8182dbc1209c61958cbf",
+        ".dic": "1b36749700585e6a4b0a26ad6044e8e7b9323f58aa76f6f31eec8bdc9af69f76"
+      }
+    }
+  },
+  "ut-sudachidict": {
+    "source": "https://github.com/utuhiro78/mozcdic-ut-sudachidict/tree/13129ddebe1cb8eabb63feccbe157adec4e1de01",
+    "dictionaries": {
+      "ut-sudachidict": {
+        "entries": 867451,
+        ".euc": "cc43fbabda5e1893072bbe8772fc335224fd0cbd121552f83645c78171d2ebd2",
+        ".dic": "69072509b71490e8b661967b614cc7ba8dcc2f76251087ddebc0a682ab1a38e0"
+      }
+    }
+  }
+}
